@@ -1,0 +1,233 @@
+body {
+  margin: 0px;
+  background-color: #eef1f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #e3edfa;
+}
+
+.container {
+  width: 90%;
+  margin: 0px auto;
+}
+
+/* First Section */
+
+.header {
+  background-color: #274a78;
+  text-align: center;
+  padding: 15px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+.header h1 {
+  color: #ffffff;
+}
+
+.header p {
+  color: #b9d3f5;
+}
+
+.header-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 13px;
+  background-color: #3a5c87;
+  padding: 13px;
+  border-radius: 20px;
+  border: #4f6d94;
+}
+
+/* Second Section */
+
+.about-me {
+  background-color: #ffffff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+
+.about-me1 {
+  padding: 30px;
+}
+
+.about-me h2 {
+  color: #1e3a6e;
+}
+
+.about-me span {
+  color: #2f63a8;
+}
+
+.btn-github {
+  background-color: #2f63a8;
+  color: #ffffff;
+  padding: 13px;
+  border-radius: 10px;
+  border: #1e3a6e;
+}
+
+.about-me-details {
+  display: inline-block;
+  width: 70%;
+  vertical-align: middle;
+  margin-left: 50px;
+}
+
+.about-me img {
+  border-radius: 50%;
+  width: 10%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Third Section */
+
+.my-skills {
+  background-color: #ffffff;
+  padding: 15px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+}
+
+.my-skills h2 {
+  color: #1e3a6e;
+}
+
+.my-skills h3 {
+  color: #2f63a8;
+}
+
+
+.card {
+  width: 22%;
+  height: 220px;
+  display: inline-block;
+  background-color: #f6f8fd;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 20px;
+  vertical-align: top;
+  border: #e6ecf7 ;
+}
+
+.my-skills-cards {
+  padding: 10px;
+
+}
+
+/* fourth Section */
+
+.experience {
+  background-color: #ffffff;
+  padding: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+
+.experience h2 {
+  color: #1e3a6e;
+}
+.experience h3 {
+  color: #2e313a;
+}
+
+.company {
+  color: #2e6ab0;
+}
+
+.experience img {
+  width: 10%;
+  display: inline-block;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.SeniorFront-EndDeveloper2 {
+  display: inline-block;
+  width: 70%;
+  background-color: #f8f9fb;
+  margin-left: 40px;
+}
+
+.card-experience {
+  background-color: #f8f9fb;
+  padding: 30px;
+  margin: 20px;
+  border-radius: 20px;
+  border-left: rgb(15, 90, 230) solid 5px;
+}
+
+.Front-EndDeveloper2 {
+  display: inline-block;
+  width: 70%;
+  background-color: #f8f9fb;
+  margin-left: 40px;
+}
+
+/* fifth Section */
+
+.contact-me {
+  background-color: #264677;
+  padding: 30px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+
+.contact-me h2 {
+  color: rgb(255, 255, 255);
+}
+
+.contact-me hr {
+  background-color: #385986;
+}
+
+.contact-me p {
+  color: #ffffff;
+}
+
+.contact-me a {
+  background-color: #3a5a82;
+  text-decoration: none;
+  color: #fcfcfc;
+  padding: 15px;
+  margin-left: 12px;
+  border: rgba(255, 255, 255, 0.049) solid 1px;
+  border-radius: 10px;
+}
+
+.links-contact-me {
+  padding: 15px;
+}
+
+/* sixth Section */
+
+.footer {
+  background-color: #0b1933;
+  text-align: center;
+  padding: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+
+.footer1 {
+  color: #ffffff;
+}
+
+.footer2 {
+  color: #8db4e2;
+}
